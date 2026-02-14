@@ -1,0 +1,17 @@
+#.env
+# NASA FIRMS API Configuration
+NASA_FIRMS_API_KEY=364592c7c7107a293d356d657d1d3b95
+# https://firms.modaps.eosdis.nasa.gov/api/country/csv/5f051a6f9a3160a9a6f039ba2d75966b/VIIRS_SNPP_NRT/IND
+#https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15
+# API Configuration
+API_HOST=0.0.0.0
+API_PORT=8000
+API_DEBUG=True
+
+# Cache Configuration
+CACHE_TTL=300  # 5 minutes
+CACHE_MAXSIZE=100
+
+# Rate Limiting
+RATE_LIMIT_REQUESTS=100
+RATE_LIMIT_WINDOW=3600  # 1 hour

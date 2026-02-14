@@ -1,0 +1,75 @@
+2025-10-15 15:37:05,440 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-10-15 15:37:05,442 - __main__ - INFO - Model loaded successfully
+2025-10-15 15:52:20,205 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-10-15 15:52:20,207 - __main__ - INFO - Model loaded successfully
+2025-10-16 13:04:33,572 - main - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-10-16 13:04:33,588 - main - INFO - Model loaded successfully
+2025-10-16 13:14:05,124 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-10-16 13:14:05,125 - main - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-10-15
+2025-10-16 13:14:07,602 - main - INFO - NASA API Response Status: 200
+2025-10-16 13:14:11,480 - main - INFO - Received 5000751 characters from NASA API
+2025-10-16 13:14:11,712 - main - INFO - Successfully parsed 60927 fire data points
+2025-10-16 13:14:11,718 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:14:12,112 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 13:14:37,804 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-10-16 13:14:37,805 - main - INFO - Returning cached data for complete/3/2025-10-15
+2025-10-16 13:14:37,805 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:14:38,143 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 13:16:17,814 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight=None risk_level=1 region='complete'
+2025-10-16 13:16:17,814 - main - INFO - Returning cached data for complete/3/2025-10-15
+2025-10-16 13:16:17,815 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:16:18,217 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 13:16:18,236 - main - INFO - After risk level filter (1): 15563 records
+2025-10-16 13:16:21,682 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight='D' risk_level=1 region='complete'
+2025-10-16 13:16:21,683 - main - INFO - Returning cached data for complete/3/2025-10-15
+2025-10-16 13:16:21,683 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:16:22,082 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 13:16:22,104 - main - INFO - After day/night filter (D): 46743 records
+2025-10-16 13:16:22,110 - main - INFO - After risk level filter (1): 5163 records
+2025-10-16 13:18:31,431 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight='D' risk_level=1 region='north'
+2025-10-16 13:18:31,432 - main - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/3/2025-10-15
+2025-10-16 13:18:33,412 - main - INFO - NASA API Response Status: 200
+2025-10-16 13:18:40,620 - main - INFO - Received 5000751 characters from NASA API
+2025-10-16 13:18:40,810 - main - INFO - Successfully parsed 60927 fire data points
+2025-10-16 13:18:40,815 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:18:41,166 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 13:18:41,186 - main - INFO - After day/night filter (D): 46743 records
+2025-10-16 13:18:41,195 - main - INFO - After risk level filter (1): 5163 records
+2025-10-16 13:20:12,973 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight='D' risk_level=1 region='north'
+2025-10-16 13:20:12,974 - main - INFO - Returning cached data for north/3/2025-10-15
+2025-10-16 13:20:12,974 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:20:13,311 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 13:20:13,331 - main - INFO - After day/night filter (D): 46743 records
+2025-10-16 13:20:13,337 - main - INFO - After risk level filter (1): 5163 records
+2025-10-16 13:22:14,952 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-10-16 13:22:14,953 - main - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-10-15
+2025-10-16 13:22:16,869 - main - INFO - NASA API Response Status: 200
+2025-10-16 13:22:29,615 - main - INFO - Received 5000751 characters from NASA API
+2025-10-16 13:22:29,775 - main - INFO - Successfully parsed 60927 fire data points
+2025-10-16 13:22:29,786 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:22:30,142 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 13:23:29,276 - main - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-10-16 13:23:29,277 - main - INFO - Returning cached data for complete/3/2025-10-15
+2025-10-16 13:23:29,278 - main - INFO - Processing 60927 fire data points
+2025-10-16 13:23:29,689 - main - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 14:59:43,511 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-10-16 14:59:43,516 - __main__ - INFO - Model loaded successfully
+2025-10-16 15:00:14,067 - __main__ - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-10-16 15:00:14,068 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-10-15
+2025-10-16 15:00:17,346 - __main__ - INFO - NASA API Response Status: 200
+2025-10-16 15:00:20,084 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-10-16 15:00:20,259 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-10-16 15:00:20,267 - __main__ - INFO - Processing 60927 fire data points
+2025-10-16 15:00:20,634 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-16 15:01:01,830 - __main__ - INFO - Received prediction request: date='2025-10-15' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-10-16 15:01:01,831 - __main__ - INFO - Returning cached data for complete/3/2025-10-15
+2025-10-16 15:01:01,831 - __main__ - INFO - Processing 60927 fire data points
+2025-10-16 15:01:02,204 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-10-18 09:17:25,353 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-10-18 09:17:25,358 - __main__ - INFO - Model loaded successfully
+2025-10-18 11:38:47,411 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-10-18 11:38:47,416 - __main__ - INFO - Model loaded successfully
+2025-11-06 13:23:42,742 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-06 13:23:42,748 - __main__ - INFO - Model loaded successfully
+2025-11-06 13:25:35,463 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-06 13:25:35,468 - __main__ - INFO - Model loaded successfully

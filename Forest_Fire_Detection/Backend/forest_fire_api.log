@@ -1,0 +1,895 @@
+2025-11-06 19:26:44,999 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-06 19:26:44,999 - __main__ - INFO - Model loaded successfully
+2025-11-06 19:28:10,517 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-06 19:28:10,518 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-05
+2025-11-06 19:28:12,827 - __main__ - INFO - NASA API Response Status: 200
+2025-11-06 19:29:11,067 - __main__ - ERROR - NASA API request timed out
+2025-11-06 19:29:11,069 - __main__ - WARNING - No fire data found for date: 2025-11-05, day_range: 3, region: complete
+2025-11-06 19:32:47,975 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-06 19:32:47,976 - __main__ - INFO - Model loaded successfully
+2025-11-06 19:33:48,888 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-06 19:33:48,892 - __main__ - INFO - Model loaded successfully
+2025-11-06 19:34:17,392 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-06 19:34:17,392 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-05
+2025-11-06 19:34:19,566 - __main__ - INFO - NASA API Response Status: 200
+2025-11-06 19:34:28,109 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-06 19:34:28,178 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-06 19:34:28,192 - __main__ - INFO - Processing 60927 fire data points
+2025-11-06 19:34:28,346 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-06 19:35:53,061 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=None region='north'
+2025-11-06 19:35:53,061 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/3/2025-11-05
+2025-11-06 19:35:55,084 - __main__ - INFO - NASA API Response Status: 200
+2025-11-06 19:35:57,167 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=0 region='north'
+2025-11-06 19:35:57,167 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/3/2025-11-05
+2025-11-06 19:35:59,450 - __main__ - INFO - NASA API Response Status: 200
+2025-11-06 19:35:59,780 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-06 19:35:59,848 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-06 19:35:59,850 - __main__ - INFO - Processing 60927 fire data points
+2025-11-06 19:36:00,006 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-06 19:36:04,853 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=2 region='north'
+2025-11-06 19:36:04,853 - __main__ - INFO - Returning cached data for north/3/2025-11-05
+2025-11-06 19:36:04,853 - __main__ - INFO - Processing 60927 fire data points
+2025-11-06 19:36:05,097 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-06 19:36:05,103 - __main__ - INFO - After risk level filter (2): 45329 records
+2025-11-06 19:36:08,702 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=2 region='north'
+2025-11-06 19:36:08,702 - __main__ - INFO - Returning cached data for north/3/2025-11-05
+2025-11-06 19:36:08,702 - __main__ - INFO - Processing 60927 fire data points
+2025-11-06 19:36:08,912 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-06 19:36:08,914 - __main__ - INFO - After risk level filter (2): 45329 records
+2025-11-06 19:36:18,607 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-06 19:36:18,703 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-06 19:36:18,707 - __main__ - INFO - Processing 60927 fire data points
+2025-11-06 19:36:18,914 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-06 19:36:18,915 - __main__ - INFO - After risk level filter (0): 35 records
+2025-11-06 19:37:17,849 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-06 19:37:17,849 - __main__ - INFO - Returning cached data for complete/3/2025-11-05
+2025-11-06 19:37:17,849 - __main__ - INFO - Processing 60927 fire data points
+2025-11-06 19:37:18,010 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-06 19:52:53,068 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-06 19:52:53,069 - __main__ - INFO - Model loaded successfully
+2025-11-06 19:53:14,622 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-06 19:53:14,622 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-05
+2025-11-06 19:53:28,638 - __main__ - INFO - NASA API Response Status: 200
+2025-11-06 19:54:15,071 - __main__ - ERROR - NASA API request timed out
+2025-11-06 19:54:15,072 - __main__ - WARNING - No fire data found for date: 2025-11-05, day_range: 3, region: complete
+2025-11-06 19:54:35,999 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-06 19:54:35,999 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-05
+2025-11-06 19:54:38,431 - __main__ - INFO - NASA API Response Status: 200
+2025-11-06 19:55:36,071 - __main__ - ERROR - NASA API request timed out
+2025-11-06 19:55:36,072 - __main__ - WARNING - No fire data found for date: 2025-11-05, day_range: 3, region: complete
+2025-11-08 09:34:16,636 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-08 09:34:16,640 - __main__ - INFO - Model loaded successfully
+2025-11-08 09:34:59,993 - __main__ - INFO - Received prediction request: date='2025-11-07' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-08 09:34:59,993 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-07
+2025-11-08 09:35:02,517 - __main__ - INFO - NASA API Response Status: 200
+2025-11-08 09:35:10,496 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-08 09:35:10,647 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-08 09:35:10,650 - __main__ - INFO - Processing 60927 fire data points
+2025-11-08 09:35:10,944 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-08 09:38:43,884 - __main__ - INFO - Received prediction request: date='2025-11-07' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-08 09:38:43,884 - __main__ - INFO - Returning cached data for complete/3/2025-11-07
+2025-11-08 09:38:43,885 - __main__ - INFO - Processing 60927 fire data points
+2025-11-08 09:38:44,245 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-08 09:39:03,766 - __main__ - INFO - Received prediction request: date='2025-11-07' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-08 09:39:03,766 - __main__ - INFO - Returning cached data for complete/3/2025-11-07
+2025-11-08 09:39:03,766 - __main__ - INFO - Processing 60927 fire data points
+2025-11-08 09:39:04,048 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-08 09:49:58,968 - __main__ - INFO - Received prediction request: date='2025-11-07' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-08 09:49:58,968 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-07
+2025-11-08 09:50:01,071 - __main__ - INFO - NASA API Response Status: 200
+2025-11-08 09:50:03,519 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-08 09:50:03,646 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-08 09:50:03,657 - __main__ - INFO - Processing 60927 fire data points
+2025-11-08 09:50:03,925 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-12 13:02:01,664 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-12 13:02:01,696 - __main__ - INFO - Model loaded successfully
+2025-11-12 13:08:27,477 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-12 13:08:27,483 - __main__ - INFO - Model loaded successfully
+2025-11-12 13:10:08,067 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-12 13:10:08,070 - __main__ - INFO - Model loaded successfully
+2025-11-12 13:10:25,318 - __main__ - INFO - Received prediction request: date='2025-11-11' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-12 13:10:25,319 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-11
+2025-11-12 13:10:27,816 - __main__ - INFO - NASA API Response Status: 200
+2025-11-12 13:11:25,632 - __main__ - ERROR - NASA API request timed out
+2025-11-12 13:11:25,635 - __main__ - WARNING - No fire data found for date: 2025-11-11, day_range: 3, region: complete
+2025-11-12 13:40:14,212 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-12 13:40:14,220 - __main__ - INFO - Model loaded successfully
+2025-11-12 13:40:31,735 - __main__ - INFO - Received prediction request: date='2025-11-11' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-12 13:40:31,736 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/3f5cd272ad649e02c02f05c3da30a57b/VIIRS_SNPP_NRT/68.1,6.5,97.4,37.6/3/2025-11-12/3f5cd272ad649e02c02f05c3da30a57b/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-11
+2025-11-12 13:40:33,100 - __main__ - INFO - NASA API Response Status: 200
+2025-11-12 13:40:33,101 - __main__ - INFO - Received 122 characters from NASA API
+2025-11-12 13:40:33,101 - __main__ - WARNING - NASA API returned no data (only headers or empty)
+2025-11-12 13:40:33,106 - __main__ - WARNING - No fire data found for date: 2025-11-11, day_range: 3, region: complete
+2025-11-12 13:46:15,762 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-12 13:46:15,772 - __main__ - INFO - Model loaded successfully
+2025-11-12 13:46:34,614 - __main__ - INFO - Received prediction request: date='2025-11-11' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-12 13:46:34,614 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-11
+2025-11-12 13:46:37,054 - __main__ - INFO - NASA API Response Status: 200
+2025-11-12 13:47:31,334 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-12 13:47:31,546 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-12 13:47:31,552 - __main__ - INFO - Processing 60927 fire data points
+2025-11-12 13:47:31,986 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-12 13:57:01,412 - __main__ - INFO - Received prediction request: date='2025-11-11' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-12 13:57:01,413 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-11
+2025-11-12 13:57:03,677 - __main__ - INFO - NASA API Response Status: 200
+2025-11-12 13:57:29,548 - __main__ - INFO - Received prediction request: date='2025-11-11' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-12 13:57:29,549 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-11
+2025-11-12 13:57:31,841 - __main__ - INFO - NASA API Response Status: 200
+2025-11-12 13:58:01,638 - __main__ - ERROR - NASA API request timed out
+2025-11-12 13:58:01,641 - __main__ - WARNING - No fire data found for date: 2025-11-11, day_range: 3, region: complete
+2025-11-12 13:58:29,629 - __main__ - ERROR - NASA API request timed out
+2025-11-12 13:58:29,633 - __main__ - WARNING - No fire data found for date: 2025-11-11, day_range: 3, region: complete
+2025-11-15 10:05:36,808 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-15 10:05:36,810 - __main__ - INFO - Model loaded successfully
+2025-11-15 10:06:13,002 - __main__ - INFO - Received prediction request: date='2025-11-14' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-15 10:06:13,004 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-14
+2025-11-15 10:06:20,705 - __main__ - INFO - NASA API Response Status: 200
+2025-11-15 10:07:08,010 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-15 10:07:08,135 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-15 10:07:08,142 - __main__ - INFO - Processing 60927 fire data points
+2025-11-15 10:07:08,420 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-15 10:08:31,575 - __main__ - INFO - Received prediction request: date='2025-11-14' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-15 10:08:31,575 - __main__ - INFO - Returning cached data for complete/3/2025-11-14
+2025-11-15 10:08:31,576 - __main__ - INFO - Processing 60927 fire data points
+2025-11-15 10:08:31,853 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-15 10:09:42,185 - __main__ - INFO - Received prediction request: date='2025-11-14' day_range=4 satellite=None daynight=None risk_level=None region='complete'
+2025-11-15 10:09:42,185 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/4/2025-11-14
+2025-11-15 10:09:45,734 - __main__ - INFO - Received prediction request: date='2025-11-14' day_range=4 satellite=None daynight=None risk_level=None region='north'
+2025-11-15 10:09:45,734 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/4/2025-11-14
+2025-11-15 10:09:49,957 - __main__ - INFO - Received prediction request: date='2025-11-14' day_range=4 satellite=None daynight=None risk_level=None region='complete'
+2025-11-15 10:09:49,957 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/4/2025-11-14
+2025-11-15 10:09:50,266 - __main__ - INFO - NASA API Response Status: 200
+2025-11-15 10:09:55,647 - __main__ - INFO - NASA API Response Status: 200
+2025-11-15 10:10:00,272 - __main__ - INFO - NASA API Response Status: 200
+2025-11-15 10:10:42,215 - __main__ - ERROR - NASA API request timed out
+2025-11-15 10:10:42,217 - __main__ - WARNING - No fire data found for date: 2025-11-14, day_range: 4, region: complete
+2025-11-15 10:10:46,220 - __main__ - ERROR - NASA API request timed out
+2025-11-15 10:10:46,223 - __main__ - WARNING - No fire data found for date: 2025-11-14, day_range: 4, region: north
+2025-11-15 10:10:50,222 - __main__ - ERROR - NASA API request timed out
+2025-11-15 10:10:50,224 - __main__ - WARNING - No fire data found for date: 2025-11-14, day_range: 4, region: complete
+2025-11-15 10:11:32,461 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-15 10:11:32,464 - __main__ - INFO - Model loaded successfully
+2025-11-15 10:11:49,161 - __main__ - INFO - Received prediction request: date='2025-11-14' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-15 10:11:49,161 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-14
+2025-11-15 10:11:56,373 - __main__ - INFO - NASA API Response Status: 200
+2025-11-15 10:12:31,694 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-15 10:12:31,816 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-15 10:12:31,819 - __main__ - INFO - Processing 60927 fire data points
+2025-11-15 10:12:32,099 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-15 15:03:08,263 - __main__ - INFO - Received prediction request: date='2025-11-14' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-15 15:03:08,269 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-14
+2025-11-15 15:03:08,282 - __main__ - ERROR - Error fetching fire data from NASA: Cannot connect to host firms.modaps.eosdis.nasa.gov:443 ssl:default [getaddrinfo failed]
+2025-11-15 15:03:08,308 - __main__ - WARNING - No fire data found for date: 2025-11-14, day_range: 3, region: complete
+2025-11-17 08:48:17,614 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 08:48:17,616 - __main__ - INFO - Model loaded successfully
+2025-11-17 08:48:47,419 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 08:48:47,420 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 08:48:51,198 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 08:49:20,288 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-17 08:49:20,544 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-17 08:49:20,558 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 08:49:20,895 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 09:43:14,811 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 09:43:14,816 - __main__ - INFO - Model loaded successfully
+2025-11-17 09:43:47,757 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 09:43:47,757 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 09:43:51,031 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 09:44:01,842 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-17 09:44:02,013 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-17 09:44:02,025 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 09:44:02,388 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 11:15:48,982 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 11:15:48,984 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 11:15:52,135 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 11:16:01,283 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 11:16:01,283 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 11:16:05,672 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-17 11:16:05,853 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-17 11:16:05,877 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 11:16:06,254 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 11:16:21,520 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 11:17:02,224 - __main__ - ERROR - NASA API request timed out
+2025-11-17 11:17:02,226 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 11:21:51,626 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 11:21:51,626 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 11:21:55,932 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 11:21:55,932 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 11:22:38,757 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 11:22:52,216 - __main__ - ERROR - NASA API request timed out
+2025-11-17 11:22:52,217 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 11:22:56,224 - __main__ - ERROR - NASA API request timed out
+2025-11-17 11:22:56,224 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 11:32:43,511 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 11:32:43,513 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 11:33:01,812 - __main__ - ERROR - Error fetching fire data from NASA: Cannot connect to host firms.modaps.eosdis.nasa.gov:443 ssl:default [The specified network name is no longer available]
+2025-11-17 11:33:01,813 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 17:49:57,082 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 17:49:57,084 - __main__ - INFO - Model loaded successfully
+2025-11-17 17:51:47,888 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 17:51:47,890 - __main__ - INFO - Model loaded successfully
+2025-11-17 17:52:11,888 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 17:52:11,890 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 17:52:16,902 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 17:52:16,902 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 17:52:17,834 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 17:52:21,706 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 17:52:30,502 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-17 17:52:30,582 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-17 17:52:30,588 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 17:52:30,761 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 17:53:12,215 - __main__ - ERROR - NASA API request timed out
+2025-11-17 17:53:12,216 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 17:54:14,391 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 17:54:14,391 - __main__ - INFO - Returning cached data for complete/3/2025-11-16
+2025-11-17 17:54:14,391 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 17:54:14,533 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 17:55:22,335 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 17:55:22,335 - __main__ - INFO - Returning cached data for complete/3/2025-11-16
+2025-11-17 17:55:22,336 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 17:55:22,523 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 17:56:56,961 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 17:56:56,962 - __main__ - INFO - Returning cached data for complete/3/2025-11-16
+2025-11-17 17:56:56,962 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 17:56:57,110 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 17:59:47,459 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 17:59:47,460 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 17:59:50,332 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:00:48,215 - __main__ - ERROR - NASA API request timed out
+2025-11-17 18:00:48,216 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 18:03:45,512 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:03:45,513 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:03:51,371 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:04:00,149 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-17 18:04:00,216 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-17 18:04:00,221 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 18:04:00,371 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 18:06:40,527 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:06:40,528 - __main__ - INFO - Returning cached data for complete/3/2025-11-16
+2025-11-17 18:06:40,528 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 18:06:40,673 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 18:08:08,517 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 18:08:08,527 - __main__ - INFO - Model loaded successfully
+2025-11-17 18:08:19,865 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:08:19,867 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/country/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/IND/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:08:22,633 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:08:22,633 - __main__ - INFO - Received 17 characters from NASA API
+2025-11-17 18:08:22,633 - __main__ - ERROR - NASA API returned 'Invalid API call' error
+2025-11-17 18:08:22,635 - __main__ - ERROR - URL attempted: https://firms.modaps.eosdis.nasa.gov/api/country/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/IND/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:08:22,636 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 18:09:01,257 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:09:01,257 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/country/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/IND/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:09:03,389 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:09:03,389 - __main__ - INFO - Received 17 characters from NASA API
+2025-11-17 18:09:03,390 - __main__ - ERROR - NASA API returned 'Invalid API call' error
+2025-11-17 18:09:03,390 - __main__ - ERROR - URL attempted: https://firms.modaps.eosdis.nasa.gov/api/country/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/IND/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:09:03,391 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 18:09:24,485 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:09:24,485 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/country/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/IND/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:09:27,044 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:09:27,044 - __main__ - INFO - Received 17 characters from NASA API
+2025-11-17 18:09:27,044 - __main__ - ERROR - NASA API returned 'Invalid API call' error
+2025-11-17 18:09:27,045 - __main__ - ERROR - URL attempted: https://firms.modaps.eosdis.nasa.gov/api/country/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/IND/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:09:27,045 - __main__ - WARNING - No fire data found for date: 2025-11-16, day_range: 3, region: complete
+2025-11-17 18:10:04,458 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 18:10:04,460 - __main__ - INFO - Model loaded successfully
+2025-11-17 18:10:24,802 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:10:24,802 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:10:28,895 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:10:34,485 - __main__ - INFO - Received 5000751 characters from NASA API
+2025-11-17 18:10:34,554 - __main__ - INFO - Successfully parsed 60927 fire data points
+2025-11-17 18:10:34,556 - __main__ - INFO - Processing 60927 fire data points
+2025-11-17 18:10:34,715 - __main__ - INFO - Risk level distribution: {2: 45329, 1: 15563, 0: 35}
+2025-11-17 18:27:07,575 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:27:07,575 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/1/2025-10-15/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:27:11,303 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:28:03,354 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 18:28:03,356 - __main__ - INFO - Model loaded successfully
+2025-11-17 18:28:40,132 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:28:40,133 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/3/2025-11-17/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:28:42,192 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:28:46,102 - __main__ - INFO - Received 703622 characters from NASA API
+2025-11-17 18:28:46,117 - __main__ - INFO - Successfully parsed 8705 fire data points
+2025-11-17 18:28:46,118 - __main__ - INFO - Processing 8705 fire data points
+2025-11-17 18:28:46,152 - __main__ - INFO - Risk level distribution: {1: 4307, 0: 2639, 2: 1759}
+2025-11-17 18:31:12,758 - __main__ - INFO - Received prediction request: date='2025-11-15' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:31:12,759 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/3/2025-11-17/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-15
+2025-11-17 18:31:16,552 - __main__ - INFO - Received prediction request: date='2025-11-01' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:31:16,553 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/3/2025-11-17/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-01
+2025-11-17 18:31:16,972 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:31:19,613 - __main__ - INFO - Received 703622 characters from NASA API
+2025-11-17 18:31:19,625 - __main__ - INFO - Successfully parsed 8705 fire data points
+2025-11-17 18:31:19,626 - __main__ - INFO - Processing 8705 fire data points
+2025-11-17 18:31:19,658 - __main__ - INFO - Risk level distribution: {1: 4307, 0: 2639, 2: 1759}
+2025-11-17 18:31:20,368 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:31:22,103 - __main__ - INFO - Received 703622 characters from NASA API
+2025-11-17 18:31:22,109 - __main__ - INFO - Successfully parsed 8705 fire data points
+2025-11-17 18:31:22,109 - __main__ - INFO - Processing 8705 fire data points
+2025-11-17 18:31:22,146 - __main__ - INFO - Risk level distribution: {1: 4307, 0: 2639, 2: 1759}
+2025-11-17 18:31:53,040 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:31:53,040 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/3/2025-11-17/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-05
+2025-11-17 18:31:56,773 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:32:06,988 - __main__ - INFO - Received 703622 characters from NASA API
+2025-11-17 18:32:06,999 - __main__ - INFO - Successfully parsed 8705 fire data points
+2025-11-17 18:32:07,000 - __main__ - INFO - Processing 8705 fire data points
+2025-11-17 18:32:07,030 - __main__ - INFO - Risk level distribution: {1: 4307, 0: 2639, 2: 1759}
+2025-11-17 18:32:09,587 - __main__ - INFO - Received prediction request: date='2025-11-05' day_range=5 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:32:09,587 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/3/2025-11-17/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/5/2025-11-05
+2025-11-17 18:32:13,490 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:32:17,638 - __main__ - INFO - Received 703622 characters from NASA API
+2025-11-17 18:32:17,651 - __main__ - INFO - Successfully parsed 8705 fire data points
+2025-11-17 18:32:17,652 - __main__ - INFO - Processing 8705 fire data points
+2025-11-17 18:32:17,682 - __main__ - INFO - Risk level distribution: {1: 4307, 0: 2639, 2: 1759}
+2025-11-17 18:32:27,434 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=5 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:32:27,435 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/3/2025-11-17/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/5/2025-11-16
+2025-11-17 18:32:29,873 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:32:29,873 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/world/3/2025-11-17/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/10/2025-11-16
+2025-11-17 18:32:33,364 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:32:35,159 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 18:32:36,013 - __main__ - INFO - Received 703622 characters from NASA API
+2025-11-17 18:32:36,026 - __main__ - INFO - Successfully parsed 8705 fire data points
+2025-11-17 18:32:36,027 - __main__ - INFO - Processing 8705 fire data points
+2025-11-17 18:32:36,057 - __main__ - INFO - Risk level distribution: {1: 4307, 0: 2639, 2: 1759}
+2025-11-17 18:33:13,558 - __main__ - INFO - Received 703622 characters from NASA API
+2025-11-17 18:33:13,572 - __main__ - INFO - Successfully parsed 8705 fire data points
+2025-11-17 18:33:13,573 - __main__ - INFO - Processing 8705 fire data points
+2025-11-17 18:33:13,602 - __main__ - INFO - Risk level distribution: {1: 4307, 0: 2639, 2: 1759}
+2025-11-17 18:46:36,602 - __main__ - INFO - Prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:46:36,604 - __main__ - INFO - Requesting NASA FIRMS: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 18:47:09,210 - __main__ - INFO - NASA FIRMS response status: 200
+2025-11-17 18:47:13,326 - __main__ - INFO - Fetched 6189 fire points
+2025-11-17 18:47:37,044 - __main__ - INFO - Prediction request: date='2025-11-16' day_range=5 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:47:37,045 - __main__ - INFO - Requesting NASA FIRMS: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/5/2025-11-16
+2025-11-17 18:47:55,908 - __main__ - INFO - NASA FIRMS response status: 200
+2025-11-17 18:47:57,866 - __main__ - INFO - Fetched 6189 fire points
+2025-11-17 18:57:21,829 - __main__ - INFO - Prediction request: date='2025-11-16' day_range=7 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 18:57:21,830 - __main__ - INFO - Requesting NASA FIRMS: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/7/2025-11-16
+2025-11-17 18:57:26,800 - __main__ - INFO - NASA FIRMS response status: 200
+2025-11-17 18:57:29,213 - __main__ - INFO - Fetched 6189 fire points
+2025-11-17 19:08:07,100 - __main__ - INFO - Prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:08:07,101 - __main__ - INFO - Requesting NASA FIRMS: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 19:08:17,359 - __main__ - INFO - NASA FIRMS response status: 200
+2025-11-17 19:08:19,632 - __main__ - INFO - Fetched 6189 fire points
+2025-11-17 19:21:09,007 - __main__ - INFO - Prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:21:09,007 - __main__ - INFO - Requesting NASA FIRMS: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 19:21:14,359 - __main__ - INFO - NASA FIRMS response status: 200
+2025-11-17 19:21:17,576 - __main__ - INFO - Fetched 6189 fire points
+2025-11-17 19:21:26,000 - __main__ - INFO - Prediction request: date='2025-11-16' day_range=6 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:21:26,001 - __main__ - INFO - Requesting NASA FIRMS: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/6/2025-11-16
+2025-11-17 19:21:32,579 - __main__ - INFO - NASA FIRMS response status: 200
+2025-11-17 19:21:36,558 - __main__ - INFO - Fetched 6189 fire points
+2025-11-17 19:39:45,655 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-17 19:39:45,658 - __main__ - INFO - Model loaded successfully
+2025-11-17 19:40:01,634 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:40:01,635 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-16
+2025-11-17 19:40:09,923 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:40:14,634 - __main__ - INFO - Received 497787 characters from NASA API
+2025-11-17 19:40:14,653 - __main__ - INFO - Successfully parsed 6189 fire data points
+2025-11-17 19:40:14,655 - __main__ - INFO - Processing 6189 fire data points
+2025-11-17 19:40:14,705 - __main__ - INFO - Risk level distribution: {1: 4454, 2: 1597, 0: 138}
+2025-11-17 19:40:44,493 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=5 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:40:44,493 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/5/2025-11-16
+2025-11-17 19:40:49,759 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:40:52,393 - __main__ - INFO - Received 497787 characters from NASA API
+2025-11-17 19:40:52,408 - __main__ - INFO - Successfully parsed 6189 fire data points
+2025-11-17 19:40:52,412 - __main__ - INFO - Processing 6189 fire data points
+2025-11-17 19:40:52,447 - __main__ - INFO - Risk level distribution: {1: 4454, 2: 1597, 0: 138}
+2025-11-17 19:41:02,486 - __main__ - INFO - Received prediction request: date='2025-11-01' day_range=5 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:41:02,487 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/5/2025-11-01
+2025-11-17 19:41:08,926 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:41:14,632 - __main__ - INFO - Received 567892 characters from NASA API
+2025-11-17 19:41:14,651 - __main__ - INFO - Successfully parsed 7051 fire data points
+2025-11-17 19:41:14,651 - __main__ - INFO - Processing 7051 fire data points
+2025-11-17 19:41:14,706 - __main__ - INFO - Risk level distribution: {1: 5607, 2: 1028, 0: 416}
+2025-11-17 19:41:26,597 - __main__ - INFO - Received prediction request: date='2025-11-04' day_range=5 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:41:26,599 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/5/2025-11-04
+2025-11-17 19:41:35,634 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:41:59,974 - __main__ - INFO - Received 747258 characters from NASA API
+2025-11-17 19:41:59,996 - __main__ - INFO - Successfully parsed 9280 fire data points
+2025-11-17 19:42:00,001 - __main__ - INFO - Processing 9280 fire data points
+2025-11-17 19:42:00,068 - __main__ - INFO - Risk level distribution: {1: 7232, 2: 1524, 0: 524}
+2025-11-17 19:42:11,209 - __main__ - INFO - Received prediction request: date='2025-11-04' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:42:11,209 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-11-04
+2025-11-17 19:42:14,512 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:42:15,673 - __main__ - INFO - Received 116433 characters from NASA API
+2025-11-17 19:42:15,679 - __main__ - INFO - Successfully parsed 1442 fire data points
+2025-11-17 19:42:15,680 - __main__ - INFO - Processing 1442 fire data points
+2025-11-17 19:42:15,702 - __main__ - INFO - Risk level distribution: {1: 1281, 0: 89, 2: 72}
+2025-11-17 19:42:23,347 - __main__ - INFO - Received prediction request: date='2025-11-04' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:42:23,347 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/10/2025-11-04
+2025-11-17 19:42:27,348 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:42:33,814 - __main__ - INFO - Received 1587081 characters from NASA API
+2025-11-17 19:42:33,858 - __main__ - INFO - Successfully parsed 19725 fire data points
+2025-11-17 19:42:33,861 - __main__ - INFO - Processing 19725 fire data points
+2025-11-17 19:42:33,962 - __main__ - INFO - Risk level distribution: {1: 14859, 2: 3907, 0: 959}
+2025-11-17 19:43:19,919 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:43:19,920 - __main__ - INFO - Returning cached data for complete/3/2025-11-16
+2025-11-17 19:43:19,920 - __main__ - INFO - Processing 6189 fire data points
+2025-11-17 19:43:19,962 - __main__ - INFO - Risk level distribution: {1: 4454, 2: 1597, 0: 138}
+2025-11-17 19:43:39,253 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:43:39,253 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-11-16
+2025-11-17 19:43:42,103 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:43:44,353 - __main__ - INFO - Received 324531 characters from NASA API
+2025-11-17 19:43:44,366 - __main__ - INFO - Successfully parsed 4031 fire data points
+2025-11-17 19:43:44,385 - __main__ - INFO - Processing 4031 fire data points
+2025-11-17 19:43:44,425 - __main__ - INFO - Risk level distribution: {1: 2822, 2: 1077, 0: 132}
+2025-11-17 19:43:53,003 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:43:53,003 - __main__ - INFO - Returning cached data for complete/1/2025-11-16
+2025-11-17 19:43:53,003 - __main__ - INFO - Processing 4031 fire data points
+2025-11-17 19:43:53,038 - __main__ - INFO - Risk level distribution: {1: 2822, 2: 1077, 0: 132}
+2025-11-17 19:44:52,428 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=1 satellite=None daynight=None risk_level=None region='south'
+2025-11-17 19:44:52,428 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/1/2025-11-16
+2025-11-17 19:44:55,934 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:44:56,665 - __main__ - INFO - Received 50703 characters from NASA API
+2025-11-17 19:44:56,669 - __main__ - INFO - Successfully parsed 628 fire data points
+2025-11-17 19:44:56,670 - __main__ - INFO - Processing 628 fire data points
+2025-11-17 19:44:56,691 - __main__ - INFO - Risk level distribution: {2: 388, 1: 229, 0: 11}
+2025-11-17 19:45:01,094 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=1 satellite=None daynight=None risk_level=None region='south'
+2025-11-17 19:45:01,094 - __main__ - INFO - Returning cached data for south/1/2025-11-16
+2025-11-17 19:45:01,095 - __main__ - INFO - Processing 628 fire data points
+2025-11-17 19:45:01,114 - __main__ - INFO - Risk level distribution: {2: 388, 1: 229, 0: 11}
+2025-11-17 19:46:05,336 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=1 satellite=None daynight=None risk_level=None region='east'
+2025-11-17 19:46:05,337 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/80.0,20.0,97.4,28.0/1/2025-11-16
+2025-11-17 19:46:09,762 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:46:11,309 - __main__ - INFO - Received 68500 characters from NASA API
+2025-11-17 19:46:11,314 - __main__ - INFO - Successfully parsed 849 fire data points
+2025-11-17 19:46:11,315 - __main__ - INFO - Processing 849 fire data points
+2025-11-17 19:46:11,339 - __main__ - INFO - Risk level distribution: {1: 702, 2: 131, 0: 16}
+2025-11-17 19:46:46,741 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=1 satellite=None daynight=None risk_level=None region='north'
+2025-11-17 19:46:46,741 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/1/2025-11-16
+2025-11-17 19:46:55,231 - __main__ - INFO - NASA API Response Status: 200
+2025-11-17 19:46:59,479 - __main__ - INFO - Received 179819 characters from NASA API
+2025-11-17 19:46:59,483 - __main__ - INFO - Successfully parsed 2235 fire data points
+2025-11-17 19:46:59,483 - __main__ - INFO - Processing 2235 fire data points
+2025-11-17 19:46:59,517 - __main__ - INFO - Risk level distribution: {1: 1458, 2: 682, 0: 95}
+2025-11-17 19:47:22,698 - __main__ - INFO - Received prediction request: date='2025-11-16' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-17 19:47:22,699 - __main__ - INFO - Returning cached data for complete/1/2025-11-16
+2025-11-17 19:47:22,699 - __main__ - INFO - Processing 4031 fire data points
+2025-11-17 19:47:22,733 - __main__ - INFO - Risk level distribution: {1: 2822, 2: 1077, 0: 132}
+2025-11-18 15:16:08,680 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-18 15:16:08,686 - __main__ - INFO - Model loaded successfully
+2025-11-18 15:17:32,452 - __main__ - INFO - Received prediction request: date='2025-11-17' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-18 15:17:32,452 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-17
+2025-11-18 15:17:35,923 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 15:17:39,074 - __main__ - INFO - Received 221250 characters from NASA API
+2025-11-18 15:17:39,098 - __main__ - INFO - Successfully parsed 2748 fire data points
+2025-11-18 15:17:39,112 - __main__ - INFO - Processing 2748 fire data points
+2025-11-18 15:17:39,172 - __main__ - INFO - Risk level distribution: {1: 2130, 2: 526, 0: 92}
+2025-11-18 15:18:33,800 - __main__ - INFO - Received prediction request: date='2025-11-17' day_range=3 satellite=None daynight=None risk_level=None region='south'
+2025-11-18 15:18:33,800 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/3/2025-11-17
+2025-11-18 15:18:36,135 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 15:18:36,135 - __main__ - INFO - Received 18936 characters from NASA API
+2025-11-18 15:18:36,143 - __main__ - INFO - Successfully parsed 234 fire data points
+2025-11-18 15:18:36,145 - __main__ - INFO - Processing 234 fire data points
+2025-11-18 15:18:36,166 - __main__ - INFO - Risk level distribution: {1: 167, 2: 66, 0: 1}
+2025-11-18 15:38:45,168 - __main__ - INFO - Received prediction request: date='2025-11-17' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-18 15:38:45,168 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-17
+2025-11-18 15:38:47,756 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 15:38:49,409 - __main__ - INFO - Received 221250 characters from NASA API
+2025-11-18 15:38:49,418 - __main__ - INFO - Successfully parsed 2748 fire data points
+2025-11-18 15:38:49,421 - __main__ - INFO - Processing 2748 fire data points
+2025-11-18 15:38:49,475 - __main__ - INFO - Risk level distribution: {1: 2130, 2: 526, 0: 92}
+2025-11-18 15:39:22,124 - __main__ - INFO - Received prediction request: date='2025-11-17' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-18 15:39:22,125 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-11-17
+2025-11-18 15:39:29,839 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 15:39:31,388 - __main__ - INFO - Received 221089 characters from NASA API
+2025-11-18 15:39:31,388 - __main__ - INFO - Successfully parsed 2746 fire data points
+2025-11-18 15:39:31,404 - __main__ - INFO - Processing 2746 fire data points
+2025-11-18 15:39:31,442 - __main__ - INFO - Risk level distribution: {1: 2128, 2: 526, 0: 92}
+2025-11-18 16:22:35,871 - __main__ - INFO - Received prediction request: date='2025-11-17' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-18 16:22:35,871 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-17
+2025-11-18 16:22:38,789 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 16:22:40,732 - __main__ - INFO - Received 338601 characters from NASA API
+2025-11-18 16:22:40,744 - __main__ - INFO - Successfully parsed 4212 fire data points
+2025-11-18 16:22:40,744 - __main__ - INFO - Processing 4212 fire data points
+2025-11-18 16:22:40,795 - __main__ - INFO - Risk level distribution: {1: 3184, 2: 936, 0: 92}
+2025-11-18 16:26:43,690 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-18 16:26:43,693 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-18
+2025-11-18 16:26:48,706 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 16:26:53,925 - __main__ - INFO - Received 117634 characters from NASA API
+2025-11-18 16:26:53,931 - __main__ - INFO - Successfully parsed 1466 fire data points
+2025-11-18 16:26:53,934 - __main__ - INFO - Processing 1466 fire data points
+2025-11-18 16:26:53,964 - __main__ - INFO - Risk level distribution: {1: 1191, 0: 184, 2: 91}
+2025-11-18 16:27:58,272 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-18 16:27:58,274 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-11-18
+2025-11-18 16:28:01,900 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 16:28:02,793 - __main__ - INFO - Received 117634 characters from NASA API
+2025-11-18 16:28:02,799 - __main__ - INFO - Successfully parsed 1466 fire data points
+2025-11-18 16:28:02,800 - __main__ - INFO - Processing 1466 fire data points
+2025-11-18 16:28:02,830 - __main__ - INFO - Risk level distribution: {1: 1191, 0: 184, 2: 91}
+2025-11-18 16:28:42,232 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=1 satellite=None daynight=None risk_level=None region='north'
+2025-11-18 16:28:42,233 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/1/2025-11-18
+2025-11-18 16:28:46,104 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 16:28:47,596 - __main__ - INFO - Received 65893 characters from NASA API
+2025-11-18 16:28:47,601 - __main__ - INFO - Successfully parsed 821 fire data points
+2025-11-18 16:28:47,604 - __main__ - INFO - Processing 821 fire data points
+2025-11-18 16:28:47,626 - __main__ - INFO - Risk level distribution: {1: 689, 0: 66, 2: 66}
+2025-11-18 16:28:59,455 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=1 satellite=None daynight=None risk_level=None region='south'
+2025-11-18 16:28:59,456 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/1/2025-11-18
+2025-11-18 16:29:01,369 - __main__ - INFO - NASA API Response Status: 200
+2025-11-18 16:29:01,370 - __main__ - INFO - Received 8997 characters from NASA API
+2025-11-18 16:29:01,372 - __main__ - INFO - Successfully parsed 111 fire data points
+2025-11-18 16:29:01,374 - __main__ - INFO - Processing 111 fire data points
+2025-11-18 16:29:01,398 - __main__ - INFO - Risk level distribution: {1: 91, 0: 14, 2: 6}
+2025-11-19 14:43:13,836 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-19 14:43:13,841 - __main__ - INFO - Model loaded successfully
+2025-11-19 14:43:40,793 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-19 14:43:40,795 - __main__ - INFO - Model loaded successfully
+2025-11-19 14:44:09,811 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 14:44:09,811 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-18
+2025-11-19 14:44:12,532 - __main__ - INFO - NASA API Response Status: 200
+2025-11-19 14:44:13,870 - __main__ - INFO - Received 172831 characters from NASA API
+2025-11-19 14:44:13,885 - __main__ - INFO - Successfully parsed 2147 fire data points
+2025-11-19 14:44:13,892 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 14:44:13,930 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 14:44:38,566 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 14:44:38,568 - __main__ - INFO - Returning cached data for complete/3/2025-11-18
+2025-11-19 14:44:38,568 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 14:44:38,651 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 14:46:26,929 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 14:46:26,929 - __main__ - INFO - Returning cached data for complete/3/2025-11-18
+2025-11-19 14:46:26,929 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 14:46:26,947 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 14:49:01,314 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 14:49:01,315 - __main__ - INFO - Returning cached data for complete/3/2025-11-18
+2025-11-19 14:49:01,315 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 14:49:01,347 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 14:56:37,123 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-19 14:56:37,126 - __main__ - INFO - Model loaded successfully
+2025-11-19 14:56:52,459 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 14:56:52,460 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-18
+2025-11-19 14:57:06,772 - __main__ - INFO - NASA API Response Status: 200
+2025-11-19 14:57:08,226 - __main__ - INFO - Received 172831 characters from NASA API
+2025-11-19 14:57:08,235 - __main__ - INFO - Successfully parsed 2147 fire data points
+2025-11-19 14:57:08,238 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 14:57:08,271 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 14:58:22,139 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=9 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 14:58:22,141 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/9/2025-11-18
+2025-11-19 14:58:26,646 - __main__ - INFO - NASA API Response Status: 200
+2025-11-19 14:58:27,574 - __main__ - INFO - Received 172831 characters from NASA API
+2025-11-19 14:58:27,582 - __main__ - INFO - Successfully parsed 2147 fire data points
+2025-11-19 14:58:27,582 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 14:58:27,609 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 14:58:42,319 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=9 satellite=None daynight=None risk_level=None region='south'
+2025-11-19 14:58:42,319 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/9/2025-11-18
+2025-11-19 14:58:48,974 - __main__ - INFO - NASA API Response Status: 200
+2025-11-19 14:58:48,974 - __main__ - INFO - Received 15858 characters from NASA API
+2025-11-19 14:58:48,974 - __main__ - INFO - Successfully parsed 196 fire data points
+2025-11-19 14:58:48,974 - __main__ - INFO - Processing 196 fire data points
+2025-11-19 14:58:48,993 - __main__ - INFO - Risk level distribution: {1: 143, 2: 52, 0: 1}
+2025-11-19 15:00:27,545 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 15:00:27,545 - __main__ - INFO - Returning cached data for complete/3/2025-11-18
+2025-11-19 15:00:27,546 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 15:00:27,573 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 15:00:51,786 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 15:00:51,788 - __main__ - INFO - Returning cached data for complete/3/2025-11-18
+2025-11-19 15:00:51,788 - __main__ - INFO - Processing 2147 fire data points
+2025-11-19 15:00:51,813 - __main__ - INFO - Risk level distribution: {1: 1611, 2: 459, 0: 77}
+2025-11-19 15:53:31,182 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-19 15:53:31,186 - __main__ - INFO - Model loaded successfully
+2025-11-19 16:01:47,934 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 16:01:47,934 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-18
+2025-11-19 16:02:02,079 - __main__ - INFO - NASA API Response Status: 200
+2025-11-19 16:02:03,519 - __main__ - INFO - Received 218564 characters from NASA API
+2025-11-19 16:02:03,532 - __main__ - INFO - Successfully parsed 2717 fire data points
+2025-11-19 16:02:03,535 - __main__ - INFO - Processing 2717 fire data points
+2025-11-19 16:02:03,574 - __main__ - INFO - Risk level distribution: {1: 2072, 2: 565, 0: 80}
+2025-11-19 16:02:29,781 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-19 16:02:29,784 - __main__ - INFO - Model loaded successfully
+2025-11-19 16:09:01,087 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-19 16:09:01,088 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-18
+2025-11-19 16:09:06,118 - __main__ - INFO - NASA API Response Status: 200
+2025-11-19 16:09:08,507 - __main__ - INFO - Received 218564 characters from NASA API
+2025-11-19 16:09:08,523 - __main__ - INFO - Successfully parsed 2717 fire data points
+2025-11-19 16:09:08,526 - __main__ - INFO - Processing 2717 fire data points
+2025-11-19 16:09:08,577 - __main__ - INFO - Risk level distribution: {1: 2072, 2: 565, 0: 80}
+2025-11-19 16:09:30,142 - __main__ - INFO - Received prediction request: date='2025-11-18' day_range=3 satellite=None daynight=None risk_level=None region='south'
+2025-11-19 16:09:30,142 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/3/2025-11-18
+2025-11-19 16:09:34,892 - __main__ - INFO - NASA API Response Status: 200
+2025-11-19 16:09:34,892 - __main__ - INFO - Received 16258 characters from NASA API
+2025-11-19 16:09:34,896 - __main__ - INFO - Successfully parsed 201 fire data points
+2025-11-19 16:09:34,897 - __main__ - INFO - Processing 201 fire data points
+2025-11-19 16:09:34,923 - __main__ - INFO - Risk level distribution: {1: 147, 2: 53, 0: 1}
+2025-11-24 12:56:03,558 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-24 12:56:03,563 - __main__ - INFO - Model loaded successfully
+2025-11-24 12:56:30,494 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 12:56:30,495 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-23
+2025-11-24 12:56:35,413 - __main__ - INFO - NASA API Response Status: 200
+2025-11-24 12:56:36,116 - __main__ - INFO - Received 177981 characters from NASA API
+2025-11-24 12:56:36,137 - __main__ - INFO - Successfully parsed 2210 fire data points
+2025-11-24 12:56:36,147 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 12:56:36,214 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:07:27,560 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-11-24 13:07:27,578 - __main__ - INFO - Model loaded successfully
+2025-11-24 13:08:01,975 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:08:01,980 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-23
+2025-11-24 13:08:04,997 - __main__ - INFO - NASA API Response Status: 200
+2025-11-24 13:08:05,614 - __main__ - INFO - Received 177981 characters from NASA API
+2025-11-24 13:08:05,627 - __main__ - INFO - Successfully parsed 2210 fire data points
+2025-11-24 13:08:05,629 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:08:05,683 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:08:48,397 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:08:48,398 - __main__ - INFO - Returning cached data for complete/3/2025-11-23
+2025-11-24 13:08:48,398 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:08:48,437 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:08:50,549 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:08:50,551 - __main__ - INFO - Returning cached data for complete/3/2025-11-23
+2025-11-24 13:08:50,551 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:08:50,593 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:16:10,746 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:16:10,747 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-23
+2025-11-24 13:16:16,305 - __main__ - INFO - NASA API Response Status: 200
+2025-11-24 13:16:16,948 - __main__ - INFO - Received 177981 characters from NASA API
+2025-11-24 13:16:16,952 - __main__ - INFO - Successfully parsed 2210 fire data points
+2025-11-24 13:16:16,953 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:16:16,970 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:18:08,683 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:18:08,683 - __main__ - INFO - Returning cached data for complete/3/2025-11-23
+2025-11-24 13:18:08,683 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:18:08,699 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:25:35,435 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:25:35,435 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-11-23
+2025-11-24 13:25:39,506 - __main__ - INFO - NASA API Response Status: 200
+2025-11-24 13:25:40,139 - __main__ - INFO - Received 177981 characters from NASA API
+2025-11-24 13:25:40,144 - __main__ - INFO - Successfully parsed 2210 fire data points
+2025-11-24 13:25:40,146 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:25:40,161 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:27:34,081 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:27:34,081 - __main__ - INFO - Returning cached data for complete/3/2025-11-23
+2025-11-24 13:27:34,081 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:27:34,097 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:27:46,499 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:27:46,500 - __main__ - INFO - Returning cached data for complete/3/2025-11-23
+2025-11-24 13:27:46,500 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:27:46,514 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:28:00,032 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:28:00,032 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/10/2025-11-23
+2025-11-24 13:28:03,229 - __main__ - INFO - NASA API Response Status: 200
+2025-11-24 13:28:03,881 - __main__ - INFO - Received 177981 characters from NASA API
+2025-11-24 13:28:03,887 - __main__ - INFO - Successfully parsed 2210 fire data points
+2025-11-24 13:28:03,887 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:28:03,909 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:28:32,041 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:28:32,041 - __main__ - INFO - Returning cached data for complete/10/2025-11-23
+2025-11-24 13:28:32,041 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:28:32,056 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:29:34,592 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:29:34,592 - __main__ - INFO - Returning cached data for complete/10/2025-11-23
+2025-11-24 13:29:34,593 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:29:34,606 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:31:57,020 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:31:57,020 - __main__ - INFO - Returning cached data for complete/10/2025-11-23
+2025-11-24 13:31:57,020 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:31:57,038 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:32:11,919 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:32:11,920 - __main__ - INFO - Returning cached data for complete/10/2025-11-23
+2025-11-24 13:32:11,920 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:32:11,937 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:32:14,066 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:32:14,066 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-11-23
+2025-11-24 13:32:15,018 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=10 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:32:15,018 - __main__ - INFO - Returning cached data for complete/10/2025-11-23
+2025-11-24 13:32:15,018 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:32:15,034 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:32:16,207 - __main__ - INFO - NASA API Response Status: 200
+2025-11-24 13:32:17,040 - __main__ - INFO - Received 177981 characters from NASA API
+2025-11-24 13:32:17,044 - __main__ - INFO - Successfully parsed 2210 fire data points
+2025-11-24 13:32:17,047 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:32:17,071 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-11-24 13:50:53,086 - __main__ - INFO - Received prediction request: date='2025-11-23' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-11-24 13:50:53,086 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-11-23
+2025-11-24 13:50:55,397 - __main__ - INFO - NASA API Response Status: 200
+2025-11-24 13:50:56,217 - __main__ - INFO - Received 177981 characters from NASA API
+2025-11-24 13:50:56,223 - __main__ - INFO - Successfully parsed 2210 fire data points
+2025-11-24 13:50:56,224 - __main__ - INFO - Processing 2210 fire data points
+2025-11-24 13:50:56,244 - __main__ - INFO - Risk level distribution: {1: 1720, 2: 427, 0: 63}
+2025-12-09 09:12:59,207 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-12-09 09:12:59,212 - __main__ - INFO - Model loaded successfully
+2025-12-09 09:14:54,601 - __main__ - INFO - Received prediction request: date='2025-12-08' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-09 09:14:54,602 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-08
+2025-12-09 09:14:57,554 - __main__ - INFO - NASA API Response Status: 200
+2025-12-09 09:14:58,785 - __main__ - INFO - Received 238011 characters from NASA API
+2025-12-09 09:14:58,799 - __main__ - INFO - Successfully parsed 2960 fire data points
+2025-12-09 09:14:58,802 - __main__ - INFO - Processing 2960 fire data points
+2025-12-09 09:14:58,840 - __main__ - INFO - Risk level distribution: {1: 2245, 2: 538, 0: 177}
+2025-12-09 09:16:24,087 - __main__ - INFO - Received prediction request: date='2025-12-08' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-09 09:16:24,089 - __main__ - INFO - Returning cached data for complete/3/2025-12-08
+2025-12-09 09:16:24,089 - __main__ - INFO - Processing 2960 fire data points
+2025-12-09 09:16:24,130 - __main__ - INFO - Risk level distribution: {1: 2245, 2: 538, 0: 177}
+2025-12-09 09:22:57,923 - __main__ - INFO - Received prediction request: date='2025-12-08' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-09 09:22:57,923 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-08
+2025-12-09 09:22:59,721 - __main__ - INFO - NASA API Response Status: 200
+2025-12-09 09:23:00,798 - __main__ - INFO - Received 238011 characters from NASA API
+2025-12-09 09:23:00,812 - __main__ - INFO - Successfully parsed 2960 fire data points
+2025-12-09 09:23:00,815 - __main__ - INFO - Processing 2960 fire data points
+2025-12-09 09:23:00,862 - __main__ - INFO - Risk level distribution: {1: 2245, 2: 538, 0: 177}
+2025-12-09 13:22:48,350 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-12-09 13:22:48,354 - __main__ - INFO - Model loaded successfully
+2025-12-09 13:23:08,688 - __main__ - INFO - Received prediction request: date='2025-12-08' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-09 13:23:08,688 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-08
+2025-12-09 13:23:11,447 - __main__ - INFO - NASA API Response Status: 200
+2025-12-09 13:23:12,531 - __main__ - INFO - Received 238011 characters from NASA API
+2025-12-09 13:23:12,594 - __main__ - INFO - Successfully parsed 2960 fire data points
+2025-12-09 13:23:12,609 - __main__ - INFO - Processing 2960 fire data points
+2025-12-09 13:23:12,687 - __main__ - INFO - Risk level distribution: {1: 2245, 2: 538, 0: 177}
+2025-12-10 10:30:49,674 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-12-10 10:30:49,682 - __main__ - INFO - Model loaded successfully
+2025-12-10 10:31:12,896 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 10:31:12,897 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-09
+2025-12-10 10:31:16,019 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 10:31:17,419 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 10:31:17,484 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 10:31:17,492 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 10:31:17,552 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 10:59:31,591 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 10:59:31,592 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-09
+2025-12-10 10:59:33,602 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 10:59:34,721 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 10:59:34,747 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 10:59:34,751 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 10:59:34,786 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 11:02:03,835 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='south'
+2025-12-10 11:02:03,836 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/3/2025-12-09
+2025-12-10 11:02:06,304 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 11:02:06,304 - __main__ - INFO - Received 32013 characters from NASA API
+2025-12-10 11:02:06,308 - __main__ - INFO - Successfully parsed 398 fire data points
+2025-12-10 11:02:06,308 - __main__ - INFO - Processing 398 fire data points
+2025-12-10 11:02:06,319 - __main__ - INFO - Risk level distribution: {1: 253, 2: 132, 0: 13}
+2025-12-10 11:02:36,939 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=8 satellite=None daynight=None risk_level=None region='south'
+2025-12-10 11:02:36,939 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/8/2025-12-09
+2025-12-10 11:02:39,678 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 11:02:39,680 - __main__ - INFO - Received 32013 characters from NASA API
+2025-12-10 11:02:39,682 - __main__ - INFO - Successfully parsed 398 fire data points
+2025-12-10 11:02:39,684 - __main__ - INFO - Processing 398 fire data points
+2025-12-10 11:02:39,703 - __main__ - INFO - Risk level distribution: {1: 253, 2: 132, 0: 13}
+2025-12-10 11:04:08,090 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=1 satellite=None daynight=None risk_level=None region='south'
+2025-12-10 11:04:08,090 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/1/2025-12-09
+2025-12-10 11:04:10,526 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 11:04:10,546 - __main__ - INFO - Received 32013 characters from NASA API
+2025-12-10 11:04:10,550 - __main__ - INFO - Successfully parsed 398 fire data points
+2025-12-10 11:04:10,552 - __main__ - INFO - Processing 398 fire data points
+2025-12-10 11:04:10,571 - __main__ - INFO - Risk level distribution: {1: 253, 2: 132, 0: 13}
+2025-12-10 11:04:13,634 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 11:04:13,636 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-12-09
+2025-12-10 11:04:16,452 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 11:04:17,781 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 11:04:17,785 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 11:04:17,785 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 11:04:17,816 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 11:24:11,609 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=1 satellite=None daynight=None risk_level=None region='south'
+2025-12-10 11:24:11,610 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,8.0,80.3,20.0/1/2025-12-09
+2025-12-10 11:24:13,387 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 11:24:13,387 - __main__ - INFO - Received 32013 characters from NASA API
+2025-12-10 11:24:13,389 - __main__ - INFO - Successfully parsed 398 fire data points
+2025-12-10 11:24:13,391 - __main__ - INFO - Processing 398 fire data points
+2025-12-10 11:24:13,402 - __main__ - INFO - Risk level distribution: {1: 253, 2: 132, 0: 13}
+2025-12-10 11:26:58,229 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=1 satellite=None daynight=None risk_level=None region='south'
+2025-12-10 11:26:58,229 - __main__ - INFO - Returning cached data for south/1/2025-12-09
+2025-12-10 11:26:58,229 - __main__ - INFO - Processing 398 fire data points
+2025-12-10 11:26:58,243 - __main__ - INFO - Risk level distribution: {1: 253, 2: 132, 0: 13}
+2025-12-10 11:27:06,925 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 11:27:06,925 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-12-09
+2025-12-10 11:27:09,234 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 11:27:10,174 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 11:27:10,184 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 11:27:10,185 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 11:27:10,202 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 11:28:02,621 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 11:28:02,622 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-09
+2025-12-10 11:28:05,003 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 11:28:06,219 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 11:28:06,221 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 11:28:06,221 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 11:28:06,255 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 12:36:38,751 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='east'
+2025-12-10 12:36:38,753 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/80.0,20.0,97.4,28.0/3/2025-12-09
+2025-12-10 12:36:42,839 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 12:36:43,579 - __main__ - INFO - Received 159024 characters from NASA API
+2025-12-10 12:36:43,614 - __main__ - INFO - Successfully parsed 1976 fire data points
+2025-12-10 12:36:43,620 - __main__ - INFO - Processing 1976 fire data points
+2025-12-10 12:36:43,665 - __main__ - INFO - Risk level distribution: {1: 1583, 2: 381, 0: 12}
+2025-12-10 12:51:03,335 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-12-10 12:51:03,340 - __main__ - INFO - Model loaded successfully
+2025-12-10 12:51:23,032 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 12:51:23,033 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-09
+2025-12-10 12:51:25,360 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 12:51:26,795 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 12:51:26,808 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 12:51:26,810 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 12:51:26,847 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 12:52:02,799 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 12:52:02,800 - __main__ - INFO - Returning cached data for complete/3/2025-12-09
+2025-12-10 12:52:02,800 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 12:52:02,826 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 12:56:26,577 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='north'
+2025-12-10 12:56:26,578 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/3/2025-12-09
+2025-12-10 12:56:29,705 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 12:56:30,339 - __main__ - INFO - Received 71786 characters from NASA API
+2025-12-10 12:56:30,343 - __main__ - INFO - Successfully parsed 892 fire data points
+2025-12-10 12:56:30,346 - __main__ - INFO - Processing 892 fire data points
+2025-12-10 12:56:30,368 - __main__ - INFO - Risk level distribution: {1: 720, 2: 144, 0: 28}
+2025-12-10 13:01:33,433 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 13:01:33,435 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-09
+2025-12-10 13:01:36,103 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 13:01:37,537 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 13:01:37,549 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 13:01:37,550 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 13:01:37,586 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 13:02:16,751 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 13:02:16,751 - __main__ - INFO - Returning cached data for complete/3/2025-12-09
+2025-12-10 13:02:16,751 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 13:02:16,792 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 13:02:29,836 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='north'
+2025-12-10 13:02:29,837 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,24.0,88.2,37.0/3/2025-12-09
+2025-12-10 13:02:39,389 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 13:02:39,898 - __main__ - INFO - Received 71786 characters from NASA API
+2025-12-10 13:02:39,900 - __main__ - INFO - Successfully parsed 892 fire data points
+2025-12-10 13:02:39,900 - __main__ - INFO - Processing 892 fire data points
+2025-12-10 13:02:39,922 - __main__ - INFO - Risk level distribution: {1: 720, 2: 144, 0: 28}
+2025-12-10 13:03:11,125 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 13:03:11,125 - __main__ - INFO - Returning cached data for complete/3/2025-12-09
+2025-12-10 13:03:11,125 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 13:03:11,155 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 13:10:41,875 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=1 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 13:10:41,876 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/1/2025-12-09
+2025-12-10 13:10:44,476 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 13:10:45,712 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 13:10:45,721 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 13:10:45,724 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 13:10:45,753 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 13:22:01,013 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=2 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 13:22:01,013 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/2/2025-12-09
+2025-12-10 13:22:01,188 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 13:22:01,188 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-09
+2025-12-10 13:22:01,811 - __main__ - INFO - Received prediction request: date='2025-12-09' day_range=4 satellite=None daynight=None risk_level=None region='complete'
+2025-12-10 13:22:01,811 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/4/2025-12-09
+2025-12-10 13:22:03,092 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 13:22:03,305 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 13:22:04,074 - __main__ - INFO - NASA API Response Status: 200
+2025-12-10 13:22:04,171 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 13:22:04,179 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 13:22:04,181 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 13:22:04,198 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 13:22:04,702 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 13:22:04,707 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 13:22:04,708 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 13:22:04,725 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-10 13:22:05,222 - __main__ - INFO - Received 245015 characters from NASA API
+2025-12-10 13:22:05,228 - __main__ - INFO - Successfully parsed 3047 fire data points
+2025-12-10 13:22:05,229 - __main__ - INFO - Processing 3047 fire data points
+2025-12-10 13:22:05,246 - __main__ - INFO - Risk level distribution: {1: 2309, 2: 681, 0: 57}
+2025-12-22 10:30:15,185 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2025-12-22 10:30:15,188 - __main__ - INFO - Model loaded successfully
+2025-12-22 11:14:43,589 - __main__ - INFO - Received prediction request: date='2025-12-21' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-22 11:14:43,590 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-21
+2025-12-22 11:14:46,164 - __main__ - INFO - NASA API Response Status: 200
+2025-12-22 11:14:47,080 - __main__ - INFO - Received 106608 characters from NASA API
+2025-12-22 11:14:47,151 - __main__ - INFO - Successfully parsed 1322 fire data points
+2025-12-22 11:14:47,159 - __main__ - INFO - Processing 1322 fire data points
+2025-12-22 11:14:47,217 - __main__ - INFO - Risk level distribution: {1: 1055, 2: 206, 0: 61}
+2025-12-22 11:18:20,187 - __main__ - INFO - Received prediction request: date='2025-12-21' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-22 11:18:20,187 - __main__ - INFO - Returning cached data for complete/3/2025-12-21
+2025-12-22 11:18:20,188 - __main__ - INFO - Processing 1322 fire data points
+2025-12-22 11:18:20,220 - __main__ - INFO - Risk level distribution: {1: 1055, 2: 206, 0: 61}
+2025-12-22 11:55:12,294 - __main__ - INFO - Received prediction request: date='2025-12-21' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2025-12-22 11:55:12,295 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2025-12-21
+2025-12-22 11:55:19,437 - __main__ - INFO - NASA API Response Status: 200
+2025-12-22 11:55:22,815 - __main__ - INFO - Received 106608 characters from NASA API
+2025-12-22 11:55:22,824 - __main__ - INFO - Successfully parsed 1322 fire data points
+2025-12-22 11:55:22,826 - __main__ - INFO - Processing 1322 fire data points
+2025-12-22 11:55:22,850 - __main__ - INFO - Risk level distribution: {1: 1055, 2: 206, 0: 61}
+2026-02-13 10:39:19,808 - __main__ - INFO - API Configuration: {'host': '0.0.0.0', 'port': 8000, 'debug': True, 'cache_ttl': 300, 'cache_maxsize': 100}
+2026-02-13 10:39:19,811 - __main__ - INFO - Model loaded successfully
+2026-02-13 10:39:41,612 - __main__ - INFO - Received prediction request: date='2026-02-12' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2026-02-13 10:39:41,612 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2026-02-12
+2026-02-13 10:39:43,969 - __main__ - INFO - NASA API Response Status: 200
+2026-02-13 10:39:44,923 - __main__ - INFO - Received 359885 characters from NASA API
+2026-02-13 10:39:44,948 - __main__ - INFO - Successfully parsed 4469 fire data points
+2026-02-13 10:39:44,957 - __main__ - INFO - Processing 4469 fire data points
+2026-02-13 10:39:45,019 - __main__ - INFO - Risk level distribution: {0: 2619, 1: 1726, 2: 124}
+2026-02-13 10:53:14,056 - __main__ - INFO - Received prediction request: date='2026-02-12' day_range=3 satellite=None daynight=None risk_level=None region='complete'
+2026-02-13 10:53:14,056 - __main__ - INFO - Fetching fire data from NASA FIRMS AREA API: https://firms.modaps.eosdis.nasa.gov/api/area/csv/364592c7c7107a293d356d657d1d3b95/VIIRS_SNPP_NRT/68.1,6.5,97.4,35.7/3/2026-02-12
+2026-02-13 10:53:16,110 - __main__ - INFO - NASA API Response Status: 200
+2026-02-13 10:53:17,343 - __main__ - INFO - Received 359885 characters from NASA API
+2026-02-13 10:53:17,356 - __main__ - INFO - Successfully parsed 4469 fire data points
+2026-02-13 10:53:17,360 - __main__ - INFO - Processing 4469 fire data points
+2026-02-13 10:53:17,401 - __main__ - INFO - Risk level distribution: {0: 2619, 1: 1726, 2: 124}
